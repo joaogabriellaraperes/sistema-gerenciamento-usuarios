@@ -1,0 +1,10 @@
+[
+    {
+        "usuario": "admin123",
+        "senha": "0123456789",
+        "nome": "admin",
+        "idade": 20,
+        "email": "admin@gmail.com",
+        "cargo": "admin"
+    }
+]
