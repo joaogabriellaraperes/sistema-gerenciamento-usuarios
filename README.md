@@ -40,10 +40,8 @@ python sistema.py
 
 O projeto possui uma conta administrativa fictícia para demonstração:
 
-```text
-Usuário: admin123
-Senha: 1234567890
-```
+**Usuário:** `admin123`  
+**Senha:** `1234567890`
 
 Essa conta é utilizada apenas para testar as funcionalidades administrativas.
 
